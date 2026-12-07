@@ -1,0 +1,24 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "MPLAB-CMake",
+			"label": "dataSender1_ma: default - Build",
+			"action": "fullbuild",
+			"buildType": "debug",
+			"configName": "default",
+			"configPath": "${workspaceFolder}/.vscode/dataSender1_ma.mplab.json",
+			"problemMatcher": [
+				"$cmakeGenerate",
+				"$cmakeBuildCompiler",
+				"$cmakeBuildLinker",
+				"$cmakeBuildLinkerMultipleDef",
+				"$xc8Error1",
+				"$xc8Error2",
+				"$nonLineSpecific",
+				"$noSeverity"
+			],
+			"group": "build"
+		}
+	]
+}

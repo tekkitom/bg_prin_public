@@ -99,10 +99,11 @@ void reqSendByButton() {
 
     // Add your code here and press Ctrl + Shift + B to build
     while (1) {
-      while (!(UCSR0A & 0x80)) {
+/*      while (!(UCSR0A & 0x80)) {
         if (PINB & 0x80)
           reqSendByButton();
       }
+          */
       while (!(UCSR0A & 0x20))
         ;
       inByte = UDR0;
